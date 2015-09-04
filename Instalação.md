@@ -4,9 +4,9 @@ Informação detalhada sobre como instalar a API.
 
 **Detalhes**
 
-1. **Instalar "Eclipse Indigo for RCP and RAP Developers"**. Efectuar o download em http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/indigosr2 ; Descompactar em /eclipse
+1. **Instalar "Eclipse Indigo for RCP and RAP Developers"**. Efectuar o download em http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/indigosr2; Descompactar em /eclipse
 
-2. **Instalar Plugins Colibri e Datanucleus**. Efectuar o download na secção "External links" em https://github.com/projectocolibri/api/wiki ; Descompactar para a pasta DROPINS do Eclipse (/eclipse/dropins)
+2. **Instalar Plugins Colibri e Datanucleus**. Efectuar o download na secção "External links" em https://github.com/projectocolibri/api/wiki; Descompactar para a pasta DROPINS do Eclipse (/eclipse/dropins)
 
 3. **Executar o Eclipse**; Criar o Workspace (Sugestão: colibri)
 
