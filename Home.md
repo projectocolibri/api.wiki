@@ -6,6 +6,4 @@ Welcome to the api wiki!
 
 [Project Forum](http://www.projectocolibri.com/forum)
 
-[Eclipse 3.7 Drops](http://archive.eclipse.org/eclipse/downloads/drops/R-3.7.2-201202080800)
-
 [Eclipse 3.8 Drops](http://archive.eclipse.org/eclipse/downloads/drops/R-3.8.2-201301310800)
